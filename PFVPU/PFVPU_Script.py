@@ -5,8 +5,8 @@ from openpyxl.utils import get_column_letter
 import re
 
 # === INPUTS ===
-docx_path = r"C:\Users\JOGILL\OneDrive - HC-SC PHAC-ASPC\Desktop\PHAC-PFVPU\Test Form PHAC-PFVPU.docx"
-excel_path = r"C:\Users\JOGILL\OneDrive - HC-SC PHAC-ASPC\Desktop\PHAC-PFVPU\output.xlsx"
+docx_path = r"C:\Users\JOGILL\OneDrive - HC-SC PHAC-ASPC\Desktop\G&C\PFVPU\data\Test Form PHAC-PFVPU.docx"
+excel_path = r"C:\Users\JOGILL\OneDrive - HC-SC PHAC-ASPC\Desktop\G&C\PFVPU\data\output.xlsx"
 sheet_name = "Sheet 1"  # Change if needed
 
 # === EXTRACT CONTENT CONTROLS & CHECKBOXES ===
